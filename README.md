@@ -26,8 +26,8 @@ Requisito: **Python 3**. Validado com Python **3.12.10**.
 Usa apenas a biblioteca padrão; não precisa instalar pacotes.
 
 ```bash
-git clone https://github.com/Videirafoo/trabalho-de-algoritmo-caca-ao-tesouro.git
-cd trabalho-de-algoritmo-caca-ao-tesouro
+git clone https://github.com/Videirafoo/Algoritmo-caca-ao-tesouro.git
+cd Algoritmo-caca-ao-tesouro
 code .
 python -X utf8 "jogo_caça_tesouro.py"
 ```
